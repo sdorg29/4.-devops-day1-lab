@@ -5,5 +5,5 @@ Day 1 DevOps practice
 - Approve- Review
 - Test
 - Approve
-test
-test1
+- test
+- test1
